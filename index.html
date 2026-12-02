@@ -245,6 +245,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .otz figcaption svg{width:14px;height:14px;flex:none}
 .otzmore{display:none;margin:8px auto 0;padding:14px 26px;border-radius:999px;border:1px solid var(--line2);background:rgba(255,255,255,.04);color:#fff;font:600 15px "Inter Tight";cursor:pointer}
 @media(max-width:700px){.otz:not(.all) figure:nth-child(n+7){display:none}.otz:not(.all)+.otzmore{display:block}}
+/* video oyna */
+.vb{position:fixed;inset:0;z-index:85;background:rgba(5,4,7,.96);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:20px}
+.vb.on{display:flex;animation:fade .3s}
+.vb video{max-width:100%;max-height:86vh;border-radius:16px;background:#000;box-shadow:0 30px 100px rgba(0,0,0,.6)}
+.vb.round video{width:min(86vw,520px);height:min(86vw,520px);border-radius:50%;object-fit:cover;max-height:none;border:4px solid var(--a1)}
+.vb .x{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.08);color:#fff;font-size:24px;cursor:pointer;z-index:2}
 /* lightbox */
 .lb{position:fixed;inset:0;z-index:80;background:rgba(5,4,7,.94);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:20px}
 .lb.on{display:flex;animation:fade .3s}
@@ -430,20 +436,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <p>Bosing — ovozi bilan ko'ring.</p>
     </div>
     <div class="reels">
-      <div class="reel rv"><video src="media/v-malaysia.mp4" poster="media/v-malaysia.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Malayziya</span><b>IIUM kutubxonasi</b></div></div>
-      <div class="reel rv"><video src="media/v-istanbul.mp4" poster="media/v-istanbul.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Turkiya</span><b>Istanbuldagi kun</b></div></div>
-      <div class="reel rv"><video src="media/v-konferensiya.mp4" poster="media/v-konferensiya.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Turkiya</span><b>Universitetda seminar</b></div></div>
-      <div class="reel rv"><video src="media/v-avtobus.mp4" poster="media/v-avtobus.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Guruh</span><b>Yo'lda kayfiyat</b></div></div>
+      <div class="reel rv"><video data-src="media/v-malaysia.mp4" poster="media/v-malaysia.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Malayziya</span><b>IIUM kutubxonasi</b></div></div>
+      <div class="reel rv"><video data-src="media/v-istanbul.mp4" poster="media/v-istanbul.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Turkiya</span><b>Istanbuldagi kun</b></div></div>
+      <div class="reel rv"><video data-src="media/v-konferensiya.mp4" poster="media/v-konferensiya.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Turkiya</span><b>Universitetda seminar</b></div></div>
+      <div class="reel rv"><video data-src="media/v-avtobus.mp4" poster="media/v-avtobus.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div><div class="cap"><span>Guruh</span><b>Yo'lda kayfiyat</b></div></div>
     </div>
     <div class="circles rv">
-      <div class="circ"><video src="media/c-1.mp4" poster="media/c-1.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-2.mp4" poster="media/c-2.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-3.mp4" poster="media/c-3.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-4.mp4" poster="media/c-4.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-5.mp4" poster="media/c-5.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-6.mp4" poster="media/c-6.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-7.mp4" poster="media/c-7.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
-      <div class="circ"><video src="media/c-8.mp4" poster="media/c-8.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-1.mp4" poster="media/c-1.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-2.mp4" poster="media/c-2.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-3.mp4" poster="media/c-3.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-4.mp4" poster="media/c-4.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-5.mp4" poster="media/c-5.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-6.mp4" poster="media/c-6.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-7.mp4" poster="media/c-7.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
+      <div class="circ"><video data-src="media/c-8.mp4" poster="media/c-8.jpg" playsinline preload="none"></video><div class="play"><svg><use href="#pl"/></svg></div></div>
     </div>
     <p class="circnote">Safarlardan jonli lavhalar</p>
   </div>
@@ -565,6 +571,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <a class="btn" href="https://t.me/ilmiyguruh" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Yozish</a>
 </div>
 
+<div class="vb" id="vb"><button class="x" aria-label="Yopish">×</button><video playsinline controls preload="auto"></video></div>
 <div class="lb" id="lb"><button class="x" aria-label="Yopish">×</button><button class="pv" aria-label="Oldingi">‹</button><img alt=""><button class="nx" aria-label="Keyingi">›</button></div>
 
 <script>
@@ -577,9 +584,14 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach((el,k)=>{el.style.transitionDelay=(k%4)*70+'ms';io.observe(el)});
 // videolar: bittasi o'ynaydi
 const vids=[...document.querySelectorAll('.reel,.circ')];
-vids.forEach(w=>{const v=w.querySelector('video');w.addEventListener('click',()=>{
-  if(v.paused){vids.forEach(o=>{if(o!==w){o.querySelector('video').pause();o.classList.remove('playing')}});v.play();w.classList.add('playing')}
-  else{v.pause();w.classList.remove('playing')}});v.addEventListener('ended',()=>w.classList.remove('playing'))});
+const vb=document.getElementById('vb'),vv=vb.querySelector('video');
+const vclose=()=>{vv.pause();vv.removeAttribute('src');vv.load();vb.classList.remove('on');document.body.style.overflow=''};
+vids.forEach(w=>w.addEventListener('click',()=>{
+  vv.src=w.querySelector('video').dataset.src;vv.poster=w.querySelector('video').poster;
+  vb.classList.toggle('round',w.classList.contains('circ'));vb.classList.add('on');document.body.style.overflow='hidden';
+  const p=vv.play();if(p&&p.catch)p.catch(()=>{});}));
+vb.querySelector('.x').onclick=vclose;vb.onclick=e=>{if(e.target===vb)vclose()};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&vb.classList.contains('on'))vclose()});
 // galereya filtr
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
   const f=b.dataset.f;document.querySelectorAll('#gal figure').forEach(g=>g.classList.toggle('hide',f!=='all'&&g.dataset.c!==f))});
